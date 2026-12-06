@@ -7,4 +7,13 @@ module top_module(
     output out,
     output out_n   ); 
 
+    wire p;
+    wire q;
+    wire r;
+    assign p = a & b;
+    assign q = c & d;
+    
+    assign out = p | q;
+    assign r  = p | q;
+    assign out_n = ~r;
 endmodule
